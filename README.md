@@ -1,21 +1,24 @@
-# 🌊 Jakarta AI Flood Predictor
+Jakarta AI Flood Predictor
 
-Aplikasi berbasis AI untuk memprediksi potensi banjir di wilayah Jakarta. Proyek ini menggunakan model Machine Learning yang dilatih dengan dataset dari Kaggle dan dideploy menggunakan framework **Streamlit**.
+A. DEMO VIDEO 
+https://github.com/user-attachments/assets/d0cf67ee-6a57-42d2-83fa-d87e4e9e630b
 
-## 🚀 Fitur Utama
-* **Prediksi Real-time:** Masukkan parameter cuaca/curah hujan dan dapatkan prediksi instan.
-* **Visualisasi Data:** Grafik tren banjir berdasarkan data historis.
-* **Interface Interaktif:** Mudah digunakan oleh pengguna awam sekalipun berkat Streamlit.
+B. OVERVIEW 
+An AI-powered application designed to predict potential flood risks in the Jakarta area. This project uses a Machine Learning model trained on datasets sourced from Kaggle and is deployed as a web application using the Streamlit framework.
 
-## 📊 Dataset
-Model ini dilatih menggunakan dataset dari **Kaggle** yang mencakup:
-* Data curah hujan harian Jakarta.
-* Level ketinggian air di berbagai pintu air (pilih yang sesuai, misal: Manggarai, Katulampa).
-* Data historis kejadian banjir.
+C. FEATURES
+- Real-time Prediction: Input weather and rainfall parameters to receive instant flood risk predictions.
+- Data Visualization: Interactive charts displaying flood trends based on historical data.
+- User-Friendly Interface: Built with Streamlit, making the application accessible even for non-technical users.
 
-## 🛠️ Tech Stack
-* Language: Python
-* Framework: Streamlit
-* Libraries: Pandas, Scikit-Learn, NumPy, Matplotlib/Seaborn
-* Model: Random Forest
- 
+D. DATASET
+- The model is trained using datasets from Kaggle, which include:
+- Daily rainfall data in Jakarta
+- Water level measurements from multiple flood gates (e.g., Manggarai, Katulampa)
+- Historical flood event records
+
+E. TECH STACK
+- Language: Python
+- Framework: Streamlit
+- Libraries: Pandas, Scikit-learn, NumPy, Matplotlib / Seaborn
+- Model: Random Forest
